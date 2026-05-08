@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=JetBrains+Mono:wght@100..800&display=swap');
+
+:root {
+  /* Editorial / Museum Light Theme */
+  --bg-base: #fdfcf9;
+  --bg-paper: #ffffff;
+  --text-main: #1a1a1a;
+  --text-muted: #5a5a5a;
+  --accent: #bc4b24; /* Terracotta / Burnt Orange */
+  --accent-soft: #f4ece6;
+  --border-fine: rgba(26, 26, 26, 0.08);
+  --shadow-elegant: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+  
+  /* Typography */
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Cormorant Garamond', serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Aliases for App.jsx compatibility */
+  --color-text-primary: var(--text-main);
+  --color-text-secondary: var(--text-muted);
+  --color-background-primary: var(--bg-paper);
+  --color-background-secondary: var(--bg-base);
+  --color-border-tertiary: var(--border-fine);
+  --color-border-secondary: var(--border-fine);
+  --border-radius-md: 0px; /* Sharp editorial look */
+  --border-radius-lg: 0px;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-base);
+  color: var(--text-main);
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Texture Overlay */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  opacity: 0.03;
+  pointer-events: none;
+  background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+  z-index: 50;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: -0.01em;
+}
+
+/* Animations */
+@keyframes reveal {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-reveal {
+  animation: reveal 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-base); }
+::-webkit-scrollbar-thumb { background: var(--accent); opacity: 0.5; }
+
+/* Interactive Elements */
+button {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hover-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-elegant);
+}

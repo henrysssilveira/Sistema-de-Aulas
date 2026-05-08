@@ -1,0 +1,151 @@
+[
+  {
+    "id": 1,
+    "icon": "🏠",
+    "color": "#4A90D9",
+    "lightColor": "#E8F3FB",
+    "title": "O que é a LGPD?",
+    "subtitle": "A lei que protege sua vida digital",
+    "duration": "15 min",
+    "analogy": "Imagine que seus dados pessoais são como sua casa. A LGPD é o código de posturas do bairro: ninguém pode entrar, reformar ou vender sua casa sem a sua autorização.",
+    "topics": [
+      { "icon": "📋", "label": "Significado e origem", "detail": "LGPD = Lei Geral de Proteção de Dados. Criada para regular como empresas coletam, usam e guardam informações de pessoas." },
+      { "icon": "🏛️", "label": "ANPD: a fiscalizadora", "detail": "É o 'síndico do bairro digital': fiscaliza, orienta e aplica multas. Pode punir empresas com até 2% do faturamento, limitado a R$ 50 milhões." },
+      { "icon": "👤", "label": "Quem é o Titular?", "detail": "Você! A pessoa física a quem os dados pertencem. É o morador da casa, o protagonista da história." },
+      { "icon": "🏢", "label": "Controlador e Operador", "detail": "Controlador = dono do projeto (decide o que fazer). Operador = empreiteira (executa o projeto a mando do dono)." }
+    ],
+    "kahoot": [1, 2, 3, 6, 9],
+    "connector": "Mas o que exatamente são esses 'dados' que a lei protege?"
+  },
+  {
+    "id": 2,
+    "icon": "🗂️",
+    "color": "#5B8C5A",
+    "lightColor": "#EAF3DE",
+    "title": "Tipos de Dados",
+    "subtitle": "Nem todo dado é igual",
+    "duration": "10 min",
+    "analogy": "Pense nos seus dados como documentos numa gaveta. Alguns são públicos (lista telefônica), outros são privados (extrato bancário), e alguns são ultrassecretos (histórico médico). A LGPD trata cada 'gaveta' de forma diferente.",
+    "topics": [
+      { "icon": "📞", "label": "Dado Pessoal", "detail": "Qualquer info que identifique ou possa identificar você: nome, e-mail, IP, placa do carro, número de telefone." },
+      { "icon": "🔒", "label": "Dado Sensível", "detail": "A gaveta com cadeado duplo: origem racial, religião, saúde, biometria, opção sexual. Exige proteção reforçada." },
+      { "icon": "🧩", "label": "Anonimização vs. Pseudonimização", "detail": "Anônimo = você jogou a chave fora (irreversível). Pseudônimo = você escondeu a chave mas ainda existe (reversível)." },
+      { "icon": "👶", "label": "Dados de crianças", "detail": "Exigem consentimento dos pais ou responsável. É como precisar de autorização dos pais para uma excursão escolar." }
+    ],
+    "kahoot": [3, 4, 13, 33, 43],
+    "connector": "Agora que sabemos o que são dados, precisamos entender: quando é permitido usá-los?"
+  },
+  {
+    "id": 3,
+    "icon": "⚖️",
+    "color": "#8B6914",
+    "lightColor": "#FAEEDA",
+    "title": "Bases Legais e Consentimento",
+    "subtitle": "A 'chave de ignição' para tratar dados",
+    "duration": "15 min",
+    "analogy": "Bases legais são como motivos válidos para entrar na casa de alguém: você pode entrar se o dono deixar (consentimento), se for pedreiro chamado para um serviço (contrato), se o síndico mandar (lei), ou se for uma emergência (interesse legítimo).",
+    "topics": [
+      { "icon": "✅", "label": "Consentimento", "detail": "Deve ser livre, informado e inequívoco. Não vale letra miúda ou caixinha já marcada. O titular pode revogar quando quiser, de graça." },
+      { "icon": "📜", "label": "Obrigação Legal", "detail": "A empresa é obrigada pela lei a tratar o dado. Ex: guardar nota fiscal por 5 anos para o fisco." },
+      { "icon": "🤝", "label": "Contrato", "detail": "Você contratou um serviço, então a empresa precisa dos seus dados para executar. Ex: e-commerce precisa do endereço para entregar." },
+      { "icon": "💡", "label": "Legítimo Interesse", "detail": "A empresa tem um motivo razoável, mas deve respeitar os direitos do titular. Não pode ser pretexto para vender sua lista de e-mails!" }
+    ],
+    "kahoot": [17, 18, 19, 36, 49],
+    "connector": "Toda coleta de dados precisa seguir princípios éticos. Quais são eles?"
+  },
+  {
+    "id": 4,
+    "icon": "🧭",
+    "color": "#6B3FA0",
+    "lightColor": "#EEEDFE",
+    "title": "Princípios da LGPD",
+    "subtitle": "As 10 regras do jogo",
+    "duration": "15 min",
+    "analogy": "Os princípios são como as regras de um bom restaurante: você só coloca na comida o que o cliente pediu (necessidade), informa os ingredientes claramente (transparência), não guarda sobras para sempre (limitação) e não discrimina clientes (não discriminação).",
+    "topics": [
+      { "icon": "🎯", "label": "Finalidade", "detail": "Coletou para entregar pizza? Use só para isso. Não pode usar o endereço para mandar propaganda política." },
+      { "icon": "📐", "label": "Necessidade", "detail": "Só o mínimo necessário. Para entregar pizza, precisa do endereço — mas não do tipo sanguíneo." },
+      { "icon": "🔍", "label": "Transparência + Livre Acesso", "detail": "O titular tem direito a saber tudo: quais dados, por quê, por quanto tempo. E pode consultar de graça, sempre." },
+      { "icon": "🛡️", "label": "Segurança + Prevenção", "detail": "Não basta só reagir aos problemas — é preciso evitá-los. Como instalar alarme antes de ser roubado." },
+      { "icon": "🚫", "label": "Não discriminação", "detail": "Dados não podem ser usados para discriminar ilegalmente. Ex: negar emprego com base em religião." },
+      { "icon": "📊", "label": "Responsabilização", "detail": "Precisa provar que cumpre a lei. Não basta afirmar — é preciso demonstrar com documentos e processos." }
+    ],
+    "kahoot": [5, 7, 12, 16, 25, 28, 31, 38],
+    "connector": "Quem é responsável por garantir esses princípios dentro da empresa?"
+  },
+  {
+    "id": 5,
+    "icon": "🧑‍💼",
+    "color": "#C0392B",
+    "lightColor": "#FCEBEB",
+    "title": "DPO e Governança",
+    "subtitle": "O guardião da privacidade",
+    "duration": "10 min",
+    "analogy": "O DPO (Encarregado de Dados) é como o médico do trabalho da privacidade: não trata dos computadores, mas garante que as pessoas e processos estejam saudáveis em relação ao uso de dados.",
+    "topics": [
+      { "icon": "👔", "label": "Quem é o DPO?", "detail": "Pode ser pessoa física, empresa ou comitê. É o canal entre a empresa, os titulares e a ANPD." },
+      { "icon": "📄", "label": "RIPD", "detail": "Relatório de Impacto à Proteção de Dados: documento que mapeia riscos e medidas de mitigação. É o 'laudo de vistoria' da privacidade." },
+      { "icon": "🏗️", "label": "Privacidade desde o design", "detail": "Segurança e privacidade devem ser incorporadas desde o início de um sistema, não adicionadas depois como um band-aid." },
+      { "icon": "❓", "label": "Em caso de dúvida...", "detail": "Sempre consulte o DPO ou o compliance. Não improvise com dados pessoais!" }
+    ],
+    "kahoot": [20, 22, 32, 50],
+    "connector": "O que acontece quando as regras são quebradas — intencionalmente ou não?"
+  },
+  {
+    "id": 6,
+    "icon": "🚨",
+    "color": "#D35400",
+    "lightColor": "#FAECE7",
+    "title": "Incidentes e Sanções",
+    "subtitle": "O que acontece quando algo dá errado",
+    "duration": "10 min",
+    "analogy": "Um incidente de segurança é como um incêndio no prédio: você precisa acionar o alarme (comunicar à ANPD e aos titulares), evacuar (conter o dano) e depois entender a causa para não repetir.",
+    "topics": [
+      { "icon": "💥", "label": "O que é um incidente?", "detail": "Qualquer acesso não autorizado, destruição, perda ou alteração de dados pessoais. Não é só 'hacker' — pode ser um e-mail enviado para a pessoa errada." },
+      { "icon": "📢", "label": "A quem comunicar?", "detail": "À ANPD e aos titulares afetados. Dentro de prazo razoável. Esconder piora tudo." },
+      { "icon": "💰", "label": "Multas e sanções", "detail": "Até 2% do faturamento, limitado a R$ 50 milhões por infração. Além de advertências, publicização da infração (nome sujo público) e suspensão de atividades." },
+      { "icon": "📅", "label": "Dados anteriores à LGPD", "detail": "A lei vale para dados coletados antes dela também. Não tem 'herança isenta'." }
+    ],
+    "kahoot": [11, 14, 15, 24, 45, 48],
+    "connector": "Como prevenir esses incidentes no dia a dia? Boas práticas de segurança!"
+  },
+  {
+    "id": 7,
+    "icon": "🔐",
+    "color": "#1A7A6E",
+    "lightColor": "#E1F5EE",
+    "title": "Segurança na Prática",
+    "subtitle": "Atitudes que protegem você e a empresa",
+    "duration": "15 min",
+    "analogy": "Segurança da informação é como higiene pessoal: parece trabalhosa no início, mas vira hábito e protege todo mundo ao redor. Assim como lavar as mãos previne doenças, boas práticas previnem vazamentos.",
+    "topics": [
+      { "icon": "🔑", "label": "Autenticação 2 fatores (2FA)", "detail": "É como ter cadeado + alarme na porta. Mesmo que alguém roube a chave (senha), não entra sem o alarme (segundo fator)." },
+      { "icon": "🔒", "label": "Criptografia", "detail": "Transforma dados em código ilegível sem a chave. Como escrever uma carta em língua inventada — só quem tem o dicionário lê." },
+      { "icon": "🖥️", "label": "Bloquear a tela (Win+L)", "detail": "Ao sair da mesa, sempre bloquear. Deixar PC desbloqueado é como deixar a gaveta de documentos aberta no corredor." },
+      { "icon": "🧠", "label": "Engenharia Social", "detail": "Manipulação psicológica para obter dados. Ex: ligação fingindo ser do TI pedindo a senha. Desconfie sempre! TI legítimo nunca pede senha." },
+      { "icon": "📧", "label": "E-mail suspeito", "detail": "Não clique! Reporte ao TI. É como receber uma encomenda que você não pediu: não abre, devolve para o remetente." },
+      { "icon": "🗑️", "label": "Descarte de documentos", "detail": "Papel com dados pessoais vai para a fragmentadora, não para o lixo comum. É como destruir o cartão de crédito antes de jogar fora." }
+    ],
+    "kahoot": [30, 34, 35, 37, 41, 46, 47],
+    "connector": "E os direitos do titular? Como ele pode exercê-los?"
+  },
+  {
+    "id": 8,
+    "icon": "⚡",
+    "color": "#2C6FAC",
+    "lightColor": "#E6F1FB",
+    "title": "Direitos do Titular",
+    "subtitle": "Você tem o controle",
+    "duration": "10 min",
+    "analogy": "Os direitos do titular são como os direitos de um hóspede num hotel: você pode pedir a conta (acesso), corrigir erros na reserva (retificação), fazer o check-out (exclusão) e levar suas coisas para outro hotel (portabilidade).",
+    "topics": [
+      { "icon": "👁️", "label": "Acesso e Confirmação", "detail": "Pergunte: 'Quais dados você tem sobre mim?' A empresa é obrigada a responder de forma clara e gratuita." },
+      { "icon": "✏️", "label": "Retificação", "detail": "Dados errados? Peça a correção. Nome com erro ortográfico, endereço desatualizado — tudo pode ser consertado." },
+      { "icon": "🚪", "label": "Eliminação", "detail": "Após o término da relação ou revogação do consentimento, os dados devem ser apagados (exceto se houver obrigação legal para guardar)." },
+      { "icon": "📦", "label": "Portabilidade", "detail": "Leve seus dados para um concorrente. Como levar seu histórico médico de uma clínica para outra." },
+      { "icon": "🌐", "label": "Redes sociais públicas", "detail": "Cuidado! Dados públicos ainda têm direitos. A finalidade original deve ser respeitada. Scraping para spam é ilegal." }
+    ],
+    "kahoot": [10, 23, 27, 29, 40, 42],
+    "connector": null
+  }
+]
